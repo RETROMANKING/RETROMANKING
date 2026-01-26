@@ -1,4 +1,4 @@
-## Hi there 👋<h1 align="center">Hi 👋, I'm RETRO MAN</h1>
+## Hi there 👋<h1 align="center">Hi 👋, I'm Dondoter Agum</h1>
 <h3 align="center">A creative mind ready to let loose</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=retromanking&label=Profile%20views&color=0e75b6&style=flat" alt="retromanking" /> </p>
@@ -11,7 +11,7 @@
 
 - 👯 I’m looking to collaborate on **Animation and AI related projects**
 
-- 📫 How to reach me **rondogodson@gmail.com**
+- 📫 How to reach me **dondoteragum@gmail.com**
 
 - ⚡ Fun fact **Im a Cinematographer and a Musician and play the Guitar**
 
